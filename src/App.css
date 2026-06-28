@@ -1,0 +1,12 @@
+.profileContainer {
+    display: flex;
+    flex-direction: column;
+}
+
+.profileCard {
+    margin: 5px;
+    border-radius: 5px;
+    border: 5px solid black;
+    border-color: aquamarine;
+    background-color: goldenrod;
+}
